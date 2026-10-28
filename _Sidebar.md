@@ -4,6 +4,7 @@
 - [RAID Chassis](RAID-Chassis)
 - [CHEST](CHEST)
 - [HOPPER](HOPPER)
+- [AUTO-CRAFTER](AUTO-CRAFTER)
 - [Data Cables](Data-Cables)
 - [Capacity](Capacity)
 - [Crafting](Crafting)
