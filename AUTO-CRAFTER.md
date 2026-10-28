@@ -8,20 +8,23 @@ A 3×3 grid on the **top** remembers a crafting recipe. Ingredients come from RA
 
 ## Faces
 
-- **Front:** 001–002 connected, 003–004 disconnected, 005–006 error
+- **Front:** connected / disconnected / error
 - **Right:** RAID in (data cable)
 - **Left:** item output
 - **Back / bottom:** blank
 - **Top:** crafting grid
 
-## Recipe memory
+## GUI
+
+Right-click opens a crafting menu. The On/Off button starts auto-crafting. Opening and closing the GUI plays the machine on/off sound; the switch itself is silent.
 
 - Right-click a top cell while holding an item to remember that item (the item is not consumed).
 - Empty-hand right-click a cell to clear it.
 - Missing stock shows a darker ghost of the remembered item.
-- Click any other face to toggle crafting on or off.
 
 No valid vanilla crafting recipe → error face and *No valid crafting recipe.*
+
+On with no RAID, or RAID full → error face.
 
 ## Flow
 
@@ -29,4 +32,10 @@ Hoppers feed RAID. The AUTO-CRAFTER only pulls from the Chassis over its right-h
 
 ## Crafting
 
-Shapeless: Amethyst CHEST + vanilla Crafter.
+Shaped: polished granite around a vanilla crafter, Quartz CHEST bottom-middle.
+
+```
+G G G
+G C G
+G Q G
+```

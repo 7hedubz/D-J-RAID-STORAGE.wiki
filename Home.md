@@ -2,7 +2,7 @@
 
 NeoForge **26.3** (`26.3.0.95`) mod. Digital storage without all that energy stuff.
 
-A **RAID Chassis** stores digitized items. **CHEST** terminals browse that storage over **data cables**. A **HOPPER** filters and extracts into nearby inventories. An **AUTO-CRAFTER** crafts from RAID.
+A **RAID Chassis** stores digitized items. **CHEST** terminals browse that storage over **data cables**. A **HOPPER** filters and extracts into nearby inventories. Machines craft, farm, collect, and watch.
 
 | Acronym | Stands for |
 |---|---|
@@ -10,6 +10,9 @@ A **RAID Chassis** stores digitized items. **CHEST** terminals browse that stora
 | CHEST | Console for Handling Encoded Storage Transactions |
 | HOPPER | Hardware Output Port for Payload Extraction and Routing |
 | AUTO-CRAFTER | Automated Universal Terminal for Outputting Crafted Resources Automatically, Fulfilling Technological Engineering Requests |
+| TREE-FARM | Timber Regrowth and Extraction Equipment — Fully Automated Replanting Machine |
+| COLLECTOR | Compact On-demand Liquid Lifting Equipment for Collection, Transfer, Output, and Redistribution |
+| LOOKER | Logical Observation and Output Kontrol Engine for Redstone |
 
 ## Pages
 
@@ -17,6 +20,10 @@ A **RAID Chassis** stores digitized items. **CHEST** terminals browse that stora
 - [CHEST](CHEST)
 - [HOPPER](HOPPER)
 - [AUTO-CRAFTER](AUTO-CRAFTER)
+- [TREE-FARM](TREE-FARM)
+- [Nether TREE-FARM](Nether-TREE-FARM)
+- [COLLECTOR](COLLECTOR)
+- [LOOKER](LOOKER)
 - [Data Cables](Data-Cables)
 - [Capacity](Capacity)
 - [Crafting](Crafting)

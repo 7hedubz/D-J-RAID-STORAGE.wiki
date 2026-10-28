@@ -5,8 +5,8 @@ First connected CHEST of the largest tier contributes its full bytes. Each extra
 ## Byte cost
 
 - First item of a stack: 16 bytes
-- Each extra item: 1 byte
-- Tools and weapons: 16 bytes each
+- Each extra of a stackable item: 1 byte
+- Anything that only stacks to 1 (tools, armor, filled buckets, etc.): **16 bytes each**
 
 Display units step at **2048** of the current unit: B → KB → MB → GB → TB → PB.
 

@@ -4,6 +4,11 @@
 - **Stone CHEST:** 8 cobblestone + iron ingot center
 - **Data cable:** string corners, iron ingots top/bottom middle, copper ingots center row → 8
 - **HOPPER:** 8 emeralds around a vanilla hopper
+- **AUTO-CRAFTER:** polished granite around a crafter, Quartz CHEST bottom-middle
+- **TREE-FARM:** Quartz CHEST + stonecutter
+- **Nether TREE-FARM:** warped/crimson stems, stonecutter, nether brick, Quartz CHEST
+- **COLLECTOR:** Iron CHEST + cauldron
+- **LOOKER:** bamboo around an observer, Quartz CHEST bottom-middle
 - **Upgrades:** 8 of the resource + redstone center, **except Netherite**
 - **Netherite upgrade:** smithing table — Netherite Upgrade template + Amethyst CHEST Upgrade + Netherite Ingot
 
