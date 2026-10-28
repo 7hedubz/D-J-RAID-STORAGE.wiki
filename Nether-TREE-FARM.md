@@ -4,7 +4,7 @@
 
 Same machine as the overworld TREE-FARM: one stem every **60 seconds**, fungus stays in the slot, RAID on the **right**.
 
-Accepts **crimson fungus** → crimson stem and **warped fungus** → warped stem.
+Accepts **crimson fungus** → crimson stem and **warped fungus** → warped stem. With **BetterNether** installed: Anchor Tree, Gloomwood, Mushroom Fir, Nether Sakura, Rubeus, Willow saplings, plus Stalagnate and Wart seeds.
 
 ## Faces
 

@@ -7,6 +7,7 @@
 - **AUTO-CRAFTER:** polished granite around a crafter, Quartz CHEST bottom-middle
 - **TREE-FARM:** Quartz CHEST + stonecutter
 - **Nether TREE-FARM:** warped/crimson stems, stonecutter, nether brick, Quartz CHEST
+- **End TREE-FARM:** Thallasium ingots around a stonecutter, Quartz CHEST bottom-middle (BetterEnd)
 - **COLLECTOR:** Iron CHEST + cauldron
 - **LOOKER:** bamboo around an observer, Quartz CHEST bottom-middle
 - **Upgrades:** 8 of the resource + redstone center, **except Netherite**

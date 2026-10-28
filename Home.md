@@ -11,6 +11,7 @@ A **RAID Chassis** stores digitized items. **CHEST** terminals browse that stora
 | HOPPER | Hardware Output Port for Payload Extraction and Routing |
 | AUTO-CRAFTER | Automated Universal Terminal for Outputting Crafted Resources Automatically, Fulfilling Technological Engineering Requests |
 | TREE-FARM | Timber Regrowth and Extraction Equipment — Fully Automated Replanting Machine |
+| End TREE-FARM | Same TREE-FARM line, but for the End |
 | COLLECTOR | Compact On-demand Liquid Lifting Equipment for Collection, Transfer, Output, and Redistribution |
 | LOOKER | Logical Observation and Output Kontrol Engine for Redstone |
 
@@ -22,6 +23,7 @@ A **RAID Chassis** stores digitized items. **CHEST** terminals browse that stora
 - [AUTO-CRAFTER](AUTO-CRAFTER)
 - [TREE-FARM](TREE-FARM)
 - [Nether TREE-FARM](Nether-TREE-FARM)
+- [End TREE-FARM](End-TREE-FARM)
 - [COLLECTOR](COLLECTOR)
 - [LOOKER](LOOKER)
 - [Data Cables](Data-Cables)

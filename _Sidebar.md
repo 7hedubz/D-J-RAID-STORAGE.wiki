@@ -7,6 +7,7 @@
 - [AUTO-CRAFTER](AUTO-CRAFTER)
 - [TREE-FARM](TREE-FARM)
 - [Nether TREE-FARM](Nether-TREE-FARM)
+- [End TREE-FARM](End-TREE-FARM)
 - [COLLECTOR](COLLECTOR)
 - [LOOKER](LOOKER)
 - [Data Cables](Data-Cables)
