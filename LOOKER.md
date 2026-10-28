@@ -9,8 +9,8 @@ Watches **only the left**. When Current Count hits Count Threshold it **resets t
 ## Faces
 
 - **Front 0001:** standby. **0002:** blink, once every 4–5 seconds.
-- **Front 0003–0004:** detected a change and incremented.
-- **Front 0005–0006:** pulsing redstone.
+- **Front 0003:** on detect, ¼ second, then **0004** ¼ second, then standby. Not played when the threshold fires.
+- **Front 0005:** on pulse, ¼ second, then **0006**. Right **0013** only for the 2-tick redstone pulse.
 - **Front 0007–0008:** error (current above threshold).
 - **Left 0010:** watch face (observer-style).
 - **Right 0012:** idle. **0013:** only while the 2-tick pulse is on.
